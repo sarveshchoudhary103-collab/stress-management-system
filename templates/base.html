@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Smart Library Management System</title>
+
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+</head>
+
+<body>
+
+<nav>
+
+<h2>📚 Smart Library</h2>
+
+<ul>
+
+<li><a href="/">Home</a></li>
+<li><a href="/login/">Login</a></li>
+<li><a href="/register/">Register</a></li>
+
+</ul>
+
+</nav>
+
+<div class="container">
+
+{% block content %}
+
+{% endblock %}
+
+</div>
+
+<footer>
+
+Copyright © 2026 Smart Library Management System
+
+</footer>
+
+</body>
+
+</html>

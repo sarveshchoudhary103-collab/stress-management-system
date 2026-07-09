@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="card">
+
+    <h2 align="center">📚 Add New Book</h2>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        <label>Title</label>
+        {{ form.title }}
+
+        <label>Author</label>
+        {{ form.author }}
+
+        <label>ISBN</label>
+        {{ form.isbn }}
+
+        <label>Category</label>
+        {{ form.category }}
+
+        <label>Quantity</label>
+        {{ form.quantity }}
+
+        <label>Available</label>
+        {{ form.available }}
+
+        <label>Published Date</label>
+        {{ form.published_date }}
+
+        <label>Description</label>
+        {{ form.description }}
+
+        <br><br>
+
+        <button type="submit">
+            💾 Save Book
+        </button>
+
+        <a href="/library/" class="btn">
+            ⬅ Back
+        </a>
+
+    </form>
+
+</div>
+
+{% endblock %}
